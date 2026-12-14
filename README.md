@@ -44,18 +44,47 @@ classification and data extraction using artificial intelligence.
 - Trash management and document restoration
 - Secure authentication
 
-## 🛠️ Tech Stack
+## 🛠️ Stack technique / Technology Stack
 
-| Category | Technologies |
+| Layer / Couche | Technologies |
 |---|---|
 | Frontend | React, JavaScript, CSS |
 | Backend | Node.js, Express.js |
-| Database | PostgreSQL |
-| Storage | S3-compatible storage (Garage) |
-| AI | Google Gemini |
-| Authentication | JWT |
-| API | REST API |
-| Version Control | Git, GitHub |
+| Database / Base de données | PostgreSQL |
+| Storage / Stockage | S3-compatible storage (Garage) |
+| Artificial Intelligence / IA | Google Gemini |
+| PDF Processing / Traitement PDF | pdf-lib |
+| Authentication / Authentification | JSON Web Tokens (JWT) |
+| Security / Sécurité | bcrypt, Protected routes, CORS |
+| Data Protection / Protection des données | Environment variables, Access control, HTTPS |
+| Data Integrity / Intégrité des données | Data validation, Parameterized SQL queries, Business rules |
+| API | RESTful API |
+| Version Control / Gestion de versions | Git, GitHub |
+
+## 🔐 Sécurité et protection des données / Security and Data Protection
+
+### 🇫🇷 Sécurité
+
+- Authentification des utilisateurs par JWT
+- Hachage des mots de passe avec bcrypt
+- Protection des routes et des ressources
+- Contrôle d'accès aux documents
+- Validation des données entrantes
+- Prévention des injections SQL
+- Gestion des informations sensibles via les variables d'environnement
+- Sécurisation des communications via HTTPS
+
+### 🇬🇧 Security
+
+- JWT-based user authentication
+- Password hashing using bcrypt
+- Protected routes and resources
+- Document access control
+- Input data validation
+- SQL injection prevention
+- Sensitive information management through environment variables
+- Secure communications over HTTPS
+
 
 ## 🏗️ Architecture
 
