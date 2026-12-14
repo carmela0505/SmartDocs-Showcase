@@ -1,6 +1,15 @@
 # SmartDocs – Intelligent Document Processing
 
-🚧 **Status: Under active development / En cours de développement**
+## 🌐 Live Demo / Démonstration
+
+🇫🇷 Découvrez SmartDocs et explorez ses fonctionnalités
+directement depuis mon portfolio.
+
+🇬🇧 Explore SmartDocs and its features directly
+through my portfolio.
+
+🚀 [Accéder à SmartDocs / Launch SmartDocs](https://smartdocs.vercel.app/
+
 
 ## 🇫🇷 Présentation du projet
 
